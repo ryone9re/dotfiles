@@ -33,9 +33,7 @@ saferm = "github:ryone9re/saferm"
 idiomatic_version_file_enable_tools = [
   "node",      # .node-version, .nvmrc
   "python",    # .python-version
+  "java",      # .java-version
   "go",        # .go-version, go.mod
   "rust",      # rust-toolchain.toml
-  "java",      # .java-version
-  "bun",       # .bun-version
-  "terraform", # .terraform-version
 ]
