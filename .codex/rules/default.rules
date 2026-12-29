@@ -111,3 +111,5 @@ prefix_rule(
         "ffmpeg -version",
     ],
 )
+prefix_rule(pattern=["ps", "-axo"], decision="allow")
+prefix_rule(pattern=["rg", "-i", "sshd|codex exec|/codex( |$)|muse|zsh -[lc]|tmux"], decision="allow")
